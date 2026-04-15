@@ -1,0 +1,3 @@
+Epoch 0: Average train loss was 2.328751026714765
+Epoch 0: Dev loss: 0.3132224916270025, Record F1: 0.1935357850414406, Record EM: 0.1351931330472103, SQL EM: 0.0
+Epoch 0: 55.79% of the generated outputs led to SQL errors

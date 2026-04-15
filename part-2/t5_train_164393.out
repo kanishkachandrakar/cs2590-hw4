@@ -1,0 +1,45 @@
+Epoch 0: Average train loss was 2.3731832590263484
+Epoch 0: Dev loss: 0.3201677352408192, Record F1: 0.2353645010611361, Record EM: 0.1888412017167382, SQL EM: 0.0
+Epoch 0: 59.23% of the generated outputs led to SQL errors
+Epoch 1: Average train loss was 0.2932959145049989
+Epoch 1: Dev loss: 0.12882832130582278, Record F1: 0.3902032180362147, Record EM: 0.2939914163090129, SQL EM: 0.008583690987124463
+Epoch 1: 22.96% of the generated outputs led to SQL errors
+Epoch 2: Average train loss was 0.15744939916087453
+Epoch 2: Dev loss: 0.08591069473382583, Record F1: 0.40211246351311286, Record EM: 0.33905579399141633, SQL EM: 0.01072961373390558
+Epoch 2: 46.35% of the generated outputs led to SQL errors
+Epoch 3: Average train loss was 0.11235478190722668
+Epoch 3: Dev loss: 0.06593046315266475, Record F1: 0.5469434628029284, Record EM: 0.44849785407725323, SQL EM: 0.01072961373390558
+Epoch 3: 24.46% of the generated outputs led to SQL errors
+Epoch 4: Average train loss was 0.08898809876537282
+Epoch 4: Dev loss: 0.05438396339740763, Record F1: 0.5174151970980289, Record EM: 0.45278969957081544, SQL EM: 0.019313304721030045
+Epoch 4: 32.83% of the generated outputs led to SQL errors
+Epoch 5: Average train loss was 0.07256580115981834
+Epoch 5: Dev loss: 0.04685746941025464, Record F1: 0.6485649718162867, Record EM: 0.5686695278969958, SQL EM: 0.019313304721030045
+Epoch 5: 18.03% of the generated outputs led to SQL errors
+Epoch 6: Average train loss was 0.06236084191907838
+Epoch 6: Dev loss: 0.04168000379323216, Record F1: 0.6581721449850254, Record EM: 0.592274678111588, SQL EM: 0.019313304721030045
+Epoch 6: 17.38% of the generated outputs led to SQL errors
+Epoch 7: Average train loss was 0.05389054219802798
+Epoch 7: Dev loss: 0.038288688593331205, Record F1: 0.6703796272422111, Record EM: 0.6072961373390557, SQL EM: 0.019313304721030045
+Epoch 7: 21.46% of the generated outputs led to SQL errors
+Epoch 8: Average train loss was 0.04869647995231857
+Epoch 8: Dev loss: 0.03451339456107181, Record F1: 0.6438162111143216, Record EM: 0.5815450643776824, SQL EM: 0.019313304721030045
+Epoch 8: 24.89% of the generated outputs led to SQL errors
+Epoch 9: Average train loss was 0.04339811740957929
+Epoch 9: Dev loss: 0.03207370341564822, Record F1: 0.7532141664315081, Record EM: 0.6995708154506438, SQL EM: 0.019313304721030045
+Epoch 9: 12.45% of the generated outputs led to SQL errors
+Epoch 10: Average train loss was 0.04008028732705904
+Epoch 10: Dev loss: 0.029267848404054022, Record F1: 0.7472060896994438, Record EM: 0.6909871244635193, SQL EM: 0.019313304721030045
+Epoch 10: 12.66% of the generated outputs led to SQL errors
+Epoch 11: Average train loss was 0.03655204417916011
+Epoch 11: Dev loss: 0.028316960647223294, Record F1: 0.7419049293401195, Record EM: 0.6995708154506438, SQL EM: 0.017167381974248927
+Epoch 11: 14.38% of the generated outputs led to SQL errors
+Epoch 12: Average train loss was 0.034351978342569485
+Epoch 12: Dev loss: 0.02676188851913599, Record F1: 0.7504610910426391, Record EM: 0.7103004291845494, SQL EM: 0.017167381974248927
+Epoch 12: 11.80% of the generated outputs led to SQL errors
+Epoch 13: Average train loss was 0.0319296584413974
+Epoch 13: Dev loss: 0.026591046627661034, Record F1: 0.7321417597239843, Record EM: 0.6931330472103004, SQL EM: 0.017167381974248927
+Epoch 13: 16.09% of the generated outputs led to SQL errors
+Epoch 14: Average train loss was 0.03051661578994717
+Epoch 14: Dev loss: 0.02518955063400536, Record F1: 0.6954011808839825, Record EM: 0.6630901287553648, SQL EM: 0.019313304721030045
+Epoch 14: 17.81% of the generated outputs led to SQL errors
